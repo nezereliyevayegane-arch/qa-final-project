@@ -1,3 +1,4 @@
+@api
 Feature: İmtahanın redaktə edilməsi (PUT /exams/{examId}/from-bank)
 
   Background:

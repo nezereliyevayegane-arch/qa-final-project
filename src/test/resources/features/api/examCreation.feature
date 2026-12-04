@@ -1,3 +1,4 @@
+@api
 Feature: Exam Creation API
   Müəllimin sual bankından və random suallarla imtahan yaratması
 

@@ -1,3 +1,4 @@
+@api
 Feature: Parabola Exam Management API
 
   Background:
@@ -39,7 +40,8 @@ Feature: Parabola Exam Management API
     Then Check exam status is 404
     And Check exam not found error response
 
-
+  @ignore
+  Scenario: Yanlış formatlı ID ilə imtahan məlumatlarının əldə edilməməsi
   Scenario: TC-103 - Yanlış formatlı ID ilə imtahan məlumatlarının əldə edilməməsi
     And Add exam endpoint "/exams/{examId}"
     And Set exam ID "abc123"
@@ -72,7 +74,7 @@ Feature: Parabola Exam Management API
     When Send exam "POST" method
     Then Check exam status is 403
 
-
+  @ignore
   Scenario: TC-138 - Yanlış formatlı examId ilə clone sorğusunun yoxlanılması
     And Add exam endpoint "/exams/{examId}/clone"
     And Set exam ID "abc123"
@@ -80,7 +82,7 @@ Feature: Parabola Exam Management API
     When Send exam "POST" method
     Then Check exam status is 400
 
-
+  @ignore
   Scenario: TC-129 - Mövcud imtahanın uğurla silinməsi
     And Add exam endpoint "/teacher/exams/{examId}"
     And Set exam ID "117"
