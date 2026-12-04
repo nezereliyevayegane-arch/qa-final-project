@@ -1,0 +1,20 @@
+{
+  "title": "Manual/Automation imtahan - N3",
+  "description": "Sual bankından təsadüfi seçilmiş suallarla imtahan",
+  "durationMinutes": 45,
+  "totalMarks": 20,
+  "scheduledAt": "2026-12-05T09:00:00Z",
+  "price": 0,
+  "examType": "GROUP",
+  "allowedStudentIds": [],
+  "allowedGroupIds": [
+    3
+  ],
+  "active": true,
+  "calculatorEnabled": false,
+  "simple": {
+    "count": 20,
+    "subject": null,
+    "grade": null
+  }
+}

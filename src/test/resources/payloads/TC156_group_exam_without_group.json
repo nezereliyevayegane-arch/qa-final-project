@@ -1,0 +1,16 @@
+{
+  "title": "Sınaq imtahanı",
+  "description": "Müəllim sual bankından imtahan",
+  "durationMinutes": 45,
+  "totalMarks": 20,
+  "scheduledAt": "2026-12-05T09:00:00Z",
+  "price": 0,
+  "questionIds": [
+    184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203
+  ],
+  "examType": "GROUP",
+  "allowedStudentIds": [],
+  "allowedGroupIds": [],
+  "active": true,
+  "calculatorEnabled": false
+}

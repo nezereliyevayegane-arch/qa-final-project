@@ -1,0 +1,20 @@
+{
+  "title": "Manual/Automation imtahan - N2",
+  "description": "Sual bankından təsadüfi seçilmiş suallarla imtahan",
+  "durationMinutes": 45,
+  "totalMarks": 20,
+  "scheduledAt": "2026-12-05T09:00:00Z",
+  "price": 0,
+  "examType": "PRIVATE",
+  "allowedStudentIds": [
+    29,30
+  ],
+  "allowedGroupIds": [],
+  "active": true,
+  "calculatorEnabled": false,
+  "simple": {
+    "count": 15,
+    "subject": null,
+    "grade": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Sınaq imtahanı (yeniləndi)",
+  "description": "Regression testing üzrə yenilənmiş imtahan",
+  "durationMinutes": 2,
+  "totalMarks": 27,
+  "scheduledAt": "2026-12-05T09:00:00Z",
+  "price": 0,
+  "questionIds": [
+    1
+  ],
+  "examType": "PRIVATE",
+  "allowedStudentIds": [],
+  "allowedGroupIds": [],
+  "active": true,
+  "calculatorEnabled": false
+}
